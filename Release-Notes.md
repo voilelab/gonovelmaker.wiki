@@ -1,5 +1,11 @@
 # Unrelease
 
+# v0.0.3
+
+* 拔掉 id field
+* 增加 unittest
+* 增加 update plugin 指令
+
 # v0.0.2
 
 * 新增 Unittest
