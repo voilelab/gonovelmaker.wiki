@@ -1,5 +1,11 @@
 # Unrelease
 
+# v0.0.5
+
+* 把 chapter/character prompt 放在單獨檔案裡面
+* 增加多個 AI backend (目前尚無作用)
+* 增加 Documentation
+
 # v0.0.4
 
 * 可以重新生成角色或章節
