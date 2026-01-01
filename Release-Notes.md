@@ -1,5 +1,11 @@
 # Unrelease
 
+# v0.0.6
+
+* 在 cli 和 gui 支援 AI Backend 的增刪改查功能
+* Init git repository
+* 增加 brew install Formula
+
 # v0.0.5
 
 * 把 chapter/character prompt 放在單獨檔案裡面
