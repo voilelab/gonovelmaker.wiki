@@ -2,10 +2,12 @@
 
 ```bash
 # Merge code
+# 可以用發 PR 的方式
 git checkout main
 git merge staging
 
 # Build Obsidian Plugin
+# 這部目前會因為 main branch 的更新自動觸發
 cd obsidian-novelmaker
 npm install
 npm run build
@@ -13,11 +15,13 @@ git add .
 git commit -m "Update obsidian plugin"
 
 # Release Tag
+# 需要去戳 Github Action
 git tag {version}
 git push
 git push --tag
 
 # Update Brew Formula
+# 會跟著上一步自動更新並且發 PR
 cd ..
 git checkout staging
 ./update-formula.sh {version}
