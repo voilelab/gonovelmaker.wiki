@@ -1,5 +1,13 @@
 # Unrelease
 
+# v0.0.7
+
+* 整理文件
+* 從 gen-* 系列指令移除 --api-key, --base-url 參數
+* 增加 version 指令
+* 增加 list available models 指令
+* 結構化 obsidian plugin
+
 # v0.0.6
 
 * 在 cli 和 gui 支援 AI Backend 的增刪改查功能
