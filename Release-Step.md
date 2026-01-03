@@ -30,3 +30,8 @@ git commit -m "Update brew formula"
 git checkout main
 git merge staging
 ```
+
+# Create release tag
+
+<img width="1885" height="816" alt="image" src="https://github.com/user-attachments/assets/6fc2d8a6-e867-4ff5-bd4f-050ead674481" />
+
